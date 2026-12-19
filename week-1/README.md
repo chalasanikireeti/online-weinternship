@@ -23,7 +23,7 @@ I used delivered orders to calculate revenue, order count, average order value, 
 
 ### Task 3 — Charts and dashboard
 
-The charts show monthly sales, category revenue, delivered orders by city, and payment mix. The dashboard brings those views together.
+The charts show monthly sales, category revenue, delivered orders by city, and payment mix. The dashboard brings those views together. The [Power BI screenshots](outputs/screenshots/) use totals across all order statuses, whereas the delivered-sales chart filters to Delivered orders.
 
 [Charts](outputs/charts) · [Dashboard image](outputs/dashboard/sales_dashboard.jpeg) · [Power BI report](https://app.powerbi.com/groups/791be74b-0e7c-41a5-9843-a9b1bfc91e6c/reports/b9716c29-ba2b-4203-a075-bab39ad91c04?ctid=ff335ba2-bb68-489a-bbdd-f49ab4319838&pbi_source=linkShare)
 
@@ -42,7 +42,9 @@ The charts show monthly sales, category revenue, delivered orders by city, and p
 
 ## Data and tools
 
-The cleaned CSV has 100,030 orders and 20 columns. It covers 1 January 2020 to 29 December 2024 and includes order and customer IDs, products, prices, quantities, payments, status, and location. The raw demo has 30 extra rows added to test the cleaning steps.
+The raw demo has 100,030 rows. The cleaned CSV has 100,000 orders and 20 columns. It covers 1 January 2020 to 29 December 2024 and includes order and customer IDs, products, prices, quantities, payments, status, and location. The raw demo has 30 extra rows added to test the cleaning steps.
+
+Dataset source: Rohit Kumar’s [Amazon Sales Dataset on Kaggle](https://www.kaggle.com/datasets/rohiteng/amazon-sales-dataset), listed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 
 ## What I checked
@@ -86,6 +88,7 @@ notebooks/week1_analysis.py
 outputs/
   charts/
   dashboard/sales_dashboard.jpeg
+  screenshots/
 reports/
   final_report.pdf
   week1_weintern.docx
