@@ -1,0 +1,16 @@
+,Type,Non-null,Unique,Most frequent
+invoice_no,string,522504,19773,573585
+stock_code,string,522504,3791,85123A
+description,str,522504,3994,WHITE HANGING HEART T-LIG
+quantity,int64,522504,374,1
+invoice_date,datetime64[us],522504,18332,2011-10-31 14:41:00
+unit_price,float64,522504,496,1.25
+customer_id,string,522504,4335,Unknown
+country,str,522504,38,United Kingdom
+line_sales_gbp,float64,522504,3855,15.0
+market,str,522504,2,UK
+market_international,int64,522504,2,0
+market_uk,int64,522504,2,1
+quantity_iqr_flag,bool,522504,2,False
+unit_price_iqr_flag,bool,522504,2,False
+line_sales_gbp_iqr_flag,bool,522504,2,False

@@ -1,0 +1,8 @@
+,Raw,Cleaned
+Invoice lines,541909,522504
+Blank cells,136534,0
+Exact duplicates,5268,0
+Unknown customer ID,135080,131354
+Unknown description,1454,0
+Nonpositive quantity,10624,0
+Nonpositive price,2517,0

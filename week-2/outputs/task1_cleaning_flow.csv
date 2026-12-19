@@ -1,0 +1,8 @@
+,Rows remaining
+Raw input,541909
+After exact duplicates,536641
+After normalization duplicates,536641
+After required fields,536641
+After cancellation exclusion,527390
+After positive quantity and price,524878
+After merchandise-only rule,522504
