@@ -15,6 +15,8 @@ This project starts with the original UCI Online Retail workbook. It cleans the 
 
 The original [raw workbook](data/raw/Online%20Retail.xlsx) is from Daqing Chen’s [Online Retail dataset, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online-retail), DOI [10.24432/C5BW33](https://doi.org/10.24432/C5BW33), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [cleaned CSV](data/cleaned/online_retail_cleaned.csv) contains a subset of the invoice lines with standardized fields, a calculated sales value, market indicators, and outlier flags.
 
+[Presentation (PowerPoint)](reports/Online%20Retail%20Sales%20Analysis%20and%20Prediction.pptx)
+
 ## Run the notebooks
 
 Open a terminal in this folder. Use Python 3.14 (the version used for the saved notebook results). Install the dependencies and launch Jupyter.
