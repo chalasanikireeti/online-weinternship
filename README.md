@@ -13,3 +13,7 @@ Each week contains its own datasets, code or notebooks, outputs, reports and a R
 
 - [Week 1 README](week-1/README.md)
 - [Week 2 README](week-2/README.md)
+
+## Week 2 · Part 2
+
+[Part 2 overview](week-2/part2/) · [Excel](week-2/part2/Project_1_Retail_Data_Preparation_and_Statistical_Analysis/) · [SQL](week-2/part2/Project_2_SQL_and_Business_Metrics_Analysis/) · [Power BI](week-2/part2/Project_3_Retail_Sales_Dashboard_and_Visualization/)

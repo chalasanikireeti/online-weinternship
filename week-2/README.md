@@ -33,3 +33,7 @@ Open the notebooks in numerical order and use **Restart Kernel and Run All Cells
 - Sales are in GBP. The analysis measures positive merchandise sales before returns, excluding fees and administrative lines. Each data row is an invoice line.
 - The forecast predicts one day at a time. It uses sales from earlier dates only. The latest 20% of eligible dates form the holdout, and model tuning uses earlier dates.
 - The weekly seasonal baseline repeats the sales value from seven days earlier. It gives the regression models a practical benchmark.
+
+## Part 2 · Retail sales analysis
+
+[Part 2 overview](part2/) · [Excel](part2/Project_1_Retail_Data_Preparation_and_Statistical_Analysis/) · [SQL](part2/Project_2_SQL_and_Business_Metrics_Analysis/) · [Power BI](part2/Project_3_Retail_Sales_Dashboard_and_Visualization/)

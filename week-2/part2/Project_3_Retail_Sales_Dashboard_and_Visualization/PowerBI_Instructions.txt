@@ -1,0 +1,19 @@
+POWER BI RETAIL SALES DASHBOARD
+
+Live report: https://app.powerbi.com/groups/791be74b-0e7c-41a5-9843-a9b1bfc91e6c/reports/983c5304-6cdb-492c-8b03-bde38dd1c855/9da44164ac5c45366bb1?experience=power-bi
+Native file: Retail_Sales_Dashboard.pbix
+PDF export: PowerBI_Report.pdf (all six pages)
+Screenshots: screenshots/ (one image per native exported page)
+
+The report uses the official Microsoft Financial Sample. Power Query reproduces the Part2 cleaning steps, with the same 700 records and 16 cleaned columns. The total sales, total profit, units and record count agree with Excel and SQL.
+
+Open the PBIX in Power BI Desktop on Windows or use the live Power BI Service report in your browser. The overview includes category, country and date filters, with a separate page for each of the five analytical visuals.
+
+KPI aggregations:
+Net sales = SUM(Sales[total_sales])
+Total profit = SUM(Sales[profit])
+Units sold = SUM(Sales[quantity])
+Record count = COUNT(Sales[total_sales])
+Average sales = AVERAGE(Sales[total_sales])
+
+All total_sales values are populated, so COUNT(total_sales) equals the count of source records.

@@ -1,0 +1,4 @@
+Microsoft Financial Sample
+Source: https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download
+Original workbook: Financial Sample.xlsx
+Raw CSV exports all 700 source rows and 16 source columns. Source records represent monthly financial line items; they are not individual invoices.

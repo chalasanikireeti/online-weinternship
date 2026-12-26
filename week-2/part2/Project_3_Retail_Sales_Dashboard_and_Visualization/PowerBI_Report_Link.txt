@@ -1,0 +1,3 @@
+Week 2 Part 2 - Retail Sales Dashboard
+https://app.powerbi.com/groups/791be74b-0e7c-41a5-9843-a9b1bfc91e6c/reports/983c5304-6cdb-492c-8b03-bde38dd1c855/9da44164ac5c45366bb1?experience=power-bi
+Access is controlled by the Power BI workspace.

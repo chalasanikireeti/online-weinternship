@@ -1,0 +1,5 @@
+700 source and cleaned records; 0 missing cells and exact duplicate rows. The literal discount band None is meaningful. Standardized date, fields and ordering. Net unit price and unit cost derived from source list price, discounts and COGS; sales and profit reconciled to source.
+
+Government leads segment sales at 52.50M (44.2% of sales).
+United States of America leads country sales at 25.03M.
+2014-10 has the highest monthly sales at 12.38M.
